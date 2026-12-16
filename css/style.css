@@ -3,6 +3,24 @@ body { font-family: sans-serif; background: #0f172a; color: #f8fafc; padding: 20
 .game-header { text-align: center; margin-bottom: 20px; }
 .status-badge { display: inline-block; background: #0284c7; padding: 6px 16px; border-radius: 20px; margin-top: 8px; font-weight: bold; }
 
+/* Panel Statistik Akurasi (Lab Challenge) */
+.stats-bar {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 12px;
+}
+.stats-bar span {
+  background: #1e293b;
+  border: 1px solid #334155;
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  color: #cbd5e1;
+}
+.stats-bar strong { color: #38bdf8; }
+
 .arena-container { display: flex; flex-wrap: wrap; justify-content: center; gap: 32px; margin-bottom: 24px; }
 .board-panel { background: #1e293b; padding: 16px; border-radius: 12px; border: 1px solid #334155; }
 .panel-top { display: flex; justify-content: space-between; margin-bottom: 12px; }
